@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import axios from 'axios';
 
-const AUTH_URL = 'http://localhost:5000/api/v1/auth';
+const AUTH_URL = `${process.env.REACT_APP_API_URL || 'http://localhost:5000/api/v1'}/auth`;
+
 
 function AuthForm({ onAuthSuccess }) {
   const [isLogin, setIsLogin] = useState(true);

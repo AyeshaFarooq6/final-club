@@ -5,7 +5,7 @@ import AddTableForm from './components/AddTableForm';
 import TableCard from './components/TableCard';
 import AuthForm from './components/AuthForm';
 
-const API_BASE = 'http://localhost:5000/api/v1';
+const API_BASE = process.env.REACT_APP_API_URL || 'http://localhost:5000/api/v1';
 
 function App() {
   const [user, setUser] = useState(() => {
