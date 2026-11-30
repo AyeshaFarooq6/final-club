@@ -1,0 +1,33 @@
+ @font-face {
+  font-family:Baloo2-bold;
+  src: url(assests/fonts/Baloo2-Bold.ttf);
+}
+@font-face {
+  font-family: Baloo2-Regular;
+  src: url(assests/fonts/Baloo2-Regular.ttf);
+}
+@font-face {
+  font-family: Baloo2-SemiBold;
+  src: url(assests/fonts/Poppins-SemiBold.ttf);
+}
+ @font-face {
+  font-family: Poppins-Bold;
+  src: url(assests/fonts/Poppins-Bold.ttf);
+}
+@font-face {
+  font-family: Poppins-Regular;
+  src: url(assests/fonts/Poppins-Regular.ttf);
+}
+@font-face {
+  font-family: Poppins-SemiBold;
+  src: url(assests/fonts/Poppins-SemiBold.ttf);
+}  
+*{
+  font-family: poppins-Regular;
+}
+h1,h2,h3,h4,button{
+  font-family: Baloo2-Bold;
+}
+:root{
+  --primary-color:red
+}

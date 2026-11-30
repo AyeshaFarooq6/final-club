@@ -1,0 +1,44 @@
+### 1. Register an Admin User (201 Created)
+POST http://localhost:5000/api/v1/auth/register
+Content-Type: application/json
+
+{
+  "name": "Ayesha Admin",
+  "email": "admin@finalshot.com",
+  "phone": "03001234567",
+  "password": "password123",
+  "role": "admin"
+}
+
+### 2. Register a Member User (201 Created)
+POST http://localhost:5000/api/v1/auth/register
+Content-Type: application/json
+
+{
+  "name": "Ali Member",
+  "email": "member@finalshot.com",
+  "phone": "03007654321",
+  "password": "password123",
+  "role": "member"
+}
+
+### 3. Login with Wrong Password (401 Unauthorized - Error Testing)
+POST http://localhost:5000/api/v1/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@finalshot.com",
+  "password": "wrongpassword"
+}
+
+### 4. Try Adding Table Without Token (401 Unauthorized - Protected Route Proof)
+POST http://localhost:5000/api/v1/tables
+Content-Type: application/json
+
+{
+  "number": 3,
+  "type": "snooker",
+  "size": "12ft",
+  "normalRate": 600,
+  "peakRate": 800
+}
